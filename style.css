@@ -1,0 +1,15 @@
+body{
+  text-align: center;
+  display: flexbox;
+  flex-wrap: wrap;
+
+}
+div{
+  height: 300px;
+  width: 500px;
+  border: 2px solid black;
+  text-align: center;
+  margin: auto;
+  display: flexbox;
+  flex-wrap: wrap;
+}
